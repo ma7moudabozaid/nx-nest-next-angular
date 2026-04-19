@@ -1,0 +1,33 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "types": ["node"],
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "strictBindCallApply": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": [],
+  "references": [
+    {
+      "path": "../../libs/api/categories/feature/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/api/products/feature/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/api/auth/feature/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/api-interfaces/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/api/core/tsconfig.lib.json"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./libs/api/categories/feature"
+    },
+    {
+      "path": "./libs/api-interfaces"
+    },
+    {
+      "path": "./apps/portal-e2e"
+    },
+    {
+      "path": "./apps/api-e2e"
+    },
+    {
+      "path": "./apps/portal"
+    },
+    {
+      "path": "./apps/api"
+    },
+    {
+      "path": "./libs/admin/dashboard/feature"
+    },
+    {
+      "path": "./libs/admin/auth/data-access"
+    },
+    {
+      "path": "./libs/admin/auth/feature"
+    },
+    {
+      "path": "./libs/admin/categories/data-access"
+    },
+    {
+      "path": "./libs/admin/products/data-access"
+    },
+    {
+      "path": "./libs/admin/categories/feature"
+    },
+    {
+      "path": "./libs/admin/products/feature"
+    },
+    {
+      "path": "./libs/portal/auth/data-access"
+    },
+    {
+      "path": "./libs/portal/auth/ui"
+    },
+    {
+      "path": "./libs/portal/auth/feature"
+    },
+    {
+      "path": "./libs/portal/products/feature"
+    },
+    {
+      "path": "./libs/portal/categories/feature"
+    },
+    {
+      "path": "./libs/portal/products/data-access"
+    },
+    {
+      "path": "./libs/portal/categories/data-access"
+    },
+    {
+      "path": "./libs/api/categories/data-access"
+    },
+    {
+      "path": "./libs/api/products/data-access"
+    },
+    {
+      "path": "./libs/api/auth/data-access"
+    },
+    {
+      "path": "./libs/api/products/feature"
+    },
+    {
+      "path": "./libs/api/auth/feature"
+    },
+    {
+      "path": "./libs/api/core"
+    },
+    {
+      "path": "./libs/api/users/data-access"
+    },
+    {
+      "path": "./apps/admin-e2e"
+    },
+    {
+      "path": "./apps/admin"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@saas/api",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/platform-express": "^11.0.0",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.0",
+    "tslib": "^2.3.0",
+    "@saas/core": "workspace:*",
+    "@saas/api-interfaces": "workspace:*",
+    "@saas/auth-feature": "workspace:*",
+    "@saas/products-feature": "workspace:*",
+    "@saas/categories-feature": "workspace:*"
+  },
+  "devDependencies": {
+    "@nestjs/testing": "^11.0.0"
+  }
+}

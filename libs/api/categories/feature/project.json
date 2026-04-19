@@ -1,0 +1,19 @@
+{
+  "name": "categories-feature",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/api/categories/feature/src",
+  "projectType": "library",
+  "tags": ["type:feature", "scope:products"],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/api/categories/feature",
+        "main": "libs/api/categories/feature/src/index.ts",
+        "tsConfig": "libs/api/categories/feature/tsconfig.lib.json",
+        "assets": ["libs/api/categories/feature/*.md"]
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+<div class="page-header">
+  <h2>Orders Management</h2>
+  <div class="header-actions">
+    <button class="btn btn-outline">Export</button>
+  </div>
+</div>
+
+<div class="card">
+  <div class="table-responsive">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Order #</th>
+          <th>Customer Info</th>
+          <th>Total</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (order of orders$ | async; track order.id) {
+          <tr>
+            <td>
+              <span class="order-number">{{ order.orderNumber }}</span>
+              <div class="text-sm text-gray">{{ order.items?.length || 0 }} items</div>
+            </td>
+            <td>
+              <div class="customer-info">
+                <span class="user-name">{{ order.shippingFullName }}</span>
+                <span class="user-email text-gray">{{ order.shippingAddressLine1 }}, {{ order.shippingCity }}</span>
+              </div>
+            </td>
+            <td>
+              <span class="price">${{ order.total.toFixed(2) }}</span>
+            </td>
+            <td>{{ order.createdAt | date:'shortDate' }}</td>
+            <td>
+              <select [value]="order.status" (change)="updateStatus(order.id, $any($event.target).value)" class="status-select" [ngClass]="order.status.toLowerCase()">
+                <option value="PENDING">Pending</option>
+                <option value="CONFIRMED">Confirmed</option>
+                <option value="PROCESSING">Processing</option>
+                <option value="SHIPPED">Shipped</option>
+                <option value="DELIVERED">Delivered</option>
+                <option value="CANCELLED">Cancelled</option>
+                <option value="REFUNDED">Refunded</option>
+              </select>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="5" class="text-center py-4">No orders found</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

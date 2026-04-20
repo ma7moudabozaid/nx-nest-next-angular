@@ -1,1 +1,1 @@
-export * from './lib/users-data-access.js';
+export * from './lib/users.service';

@@ -1,6 +1,6 @@
 import { Card, CardHeader, CardBody } from '@heroui/card';
-import { Divider } from '@heroui/divider';
 import { Button } from '@heroui/button';
+import { Divider } from '@heroui/divider';
 
 export default function Index() {
   return (

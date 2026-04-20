@@ -55,3 +55,6 @@ out
 
 vitest.config.*.timestamp*
 /generated/prisma
+.env
+.env.*
+!.env.example

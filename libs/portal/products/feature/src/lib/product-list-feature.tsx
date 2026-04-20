@@ -6,11 +6,12 @@ import { Product } from '@saas/api-interfaces';
 import { Card, CardHeader, CardBody, CardFooter } from '@heroui/card';
 import { Button } from '@heroui/button';
 import { Spinner } from '@heroui/spinner';
-import { Image } from '@heroui/image';
+import { useCartStore } from '@saas/portal-cart';
 
 export const ProductListFeature = () => {
   const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
+  const addToCart = useCartStore((state) => state.addToCart);
 
   useEffect(() => {
     productApi.findAll().then(setProducts).finally(() => setLoading(false));
@@ -40,12 +41,9 @@ export const ProductListFeature = () => {
         {products.map((product) => (
           <Card key={product.id} shadow="sm" isPressable onPress={() => console.log('item pressed')}>
             <CardBody className="p-0 overflow-visible">
-              <Image
-                shadow="sm"
-                radius="lg"
-                width="100%"
+              <img
                 alt={product.name}
-                className="w-full object-cover h-[240px]"
+                className="w-full object-cover h-[240px] rounded-lg shadow-sm"
                 src={product.imageUrl || 'https://heroui.com/images/hero-card-complete.jpeg'}
               />
             </CardBody>
@@ -57,7 +55,12 @@ export const ProductListFeature = () => {
               <p className="text-sm text-default-400 line-clamp-2">
                 {product.description || 'No description available for this product.'}
               </p>
-              <Button fullWidth color="primary" className="mt-2 font-semibold">
+              <Button 
+                fullWidth 
+                color="primary" 
+                className="mt-2 font-semibold"
+                onPress={() => addToCart(product)}
+              >
                 Add to Cart
               </Button>
             </CardFooter>

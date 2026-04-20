@@ -11,6 +11,12 @@
       "path": "../../libs/admin/dashboard/feature/tsconfig.lib.json"
     },
     {
+      "path": "../../libs/admin/users/feature/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/admin/orders/feature/tsconfig.lib.json"
+    },
+    {
       "path": "../../libs/admin/categories/feature/tsconfig.lib.json"
     },
     {

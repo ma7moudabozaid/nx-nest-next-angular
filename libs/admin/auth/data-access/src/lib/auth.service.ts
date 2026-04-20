@@ -1,5 +1,5 @@
 import { Injectable, signal, inject } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 import { tap } from 'rxjs/operators';
 import {
   AuthResponse,
@@ -11,7 +11,7 @@ import {
 @Injectable({ providedIn: 'root' })
 export class AuthService {
   private http = inject(HttpClient);
-  currentUser = signal<User | null>(null);
+  currentUser = signal<User | null>(JSON.parse(localStorage.getItem('user') || 'null'));
   accessToken = signal<string | null>(localStorage.getItem('token'));
 
   constructor() {
@@ -27,6 +27,7 @@ export class AuthService {
         this.accessToken.set(res.accessToken);
         this.currentUser.set(res.user);
         localStorage.setItem('token', res.accessToken);
+        localStorage.setItem('user', JSON.stringify(res.user));
       }),
     );
   }
@@ -37,6 +38,7 @@ export class AuthService {
         this.accessToken.set(res.accessToken);
         this.currentUser.set(res.user);
         localStorage.setItem('token', res.accessToken);
+        localStorage.setItem('user', JSON.stringify(res.user));
       }),
     );
   }
@@ -44,12 +46,25 @@ export class AuthService {
   getMe() {
     return this.http
       .get<User>('/api/auth/me')
-      .pipe(tap((user) => this.currentUser.set(user)));
+      .pipe(
+        tap({
+          next: (user) => {
+            this.currentUser.set(user);
+            localStorage.setItem('user', JSON.stringify(user));
+          },
+          error: (err: HttpErrorResponse) => {
+            if (err.status === 401) {
+              this.logout();
+            }
+          }
+        })
+      );
   }
 
   logout() {
     this.accessToken.set(null);
     this.currentUser.set(null);
     localStorage.removeItem('token');
+    localStorage.removeItem('user');
   }
 }

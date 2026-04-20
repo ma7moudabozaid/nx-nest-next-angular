@@ -20,6 +20,18 @@ export const appRoutes: Routes = [
       import('@saas/admin-categories-feature').then((m) => m.categoryRoutes),
   },
   {
+    path: 'orders',
+    canActivate: [authGuard],
+    loadChildren: () =>
+      import('@saas/admin-orders-feature').then((m) => m.adminOrdersFeatureRoutes),
+  },
+  {
+    path: 'users',
+    canActivate: [authGuard],
+    loadChildren: () =>
+      import('@saas/admin-users-feature').then((m) => m.adminUsersFeatureRoutes),
+  },
+  {
     path: '',
     canActivate: [authGuard],
     loadChildren: () =>

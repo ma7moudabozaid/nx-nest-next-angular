@@ -10,42 +10,114 @@
     "declarationMap": true,
     "composite": true,
     "paths": {
-      "@saas/api-interfaces": ["libs/api-interfaces/src/index.ts"],
-      "@saas/core": ["libs/api/core/src/index.ts"],
-      "@saas/auth-data-access": ["libs/api/auth/data-access/src/index.ts"],
-      "@saas/auth-feature": ["libs/api/auth/feature/src/index.ts"],
-
-      "@saas/products-data-access": ["libs/api/products/data-access/src/index.ts"],
-      "@saas/products-feature": ["libs/api/products/feature/src/index.ts"],
-
+      "@saas/api-interfaces": [
+        "libs/api-interfaces/src/index.ts"
+      ],
+      "@saas/core": [
+        "libs/api/core/src/index.ts"
+      ],
+      "@saas/auth-data-access": [
+        "libs/api/auth/data-access/src/index.ts"
+      ],
+      "@saas/auth-feature": [
+        "libs/api/auth/feature/src/index.ts"
+      ],
+      "@saas/products-data-access": [
+        "libs/api/products/data-access/src/index.ts"
+      ],
+      "@saas/products-feature": [
+        "libs/api/products/feature/src/index.ts"
+      ],
       "@saas/categories-data-access": [
         "libs/api/categories/data-access/src/index.ts"
       ],
-      "@saas/users-data-access": ["libs/api/users/data-access/src/index.ts"],
-
-      "@saas/categories-feature": ["libs/api/categories/feature/src/index.ts"],
-      "@saas/admin-auth-data-access": ["libs/admin/auth/data-access/src/index.ts"],
-      "@saas/admin-auth-feature": ["libs/admin/auth/feature/src/index.ts"],
+      "@saas/users-data-access": [
+        "libs/api/users/data-access/src/index.ts"
+      ],
+      "@saas/users-feature": [
+        "libs/api/users/feature/src/index.ts"
+      ],
+      "@saas/cart-data-access": [
+        "libs/api/cart/data-access/src/index.ts"
+      ],
+      "@saas/cart-feature": [
+        "libs/api/cart/feature/src/index.ts"
+      ],
+      "@saas/orders-data-access": [
+        "libs/api/orders/data-access/src/index.ts"
+      ],
+      "@saas/orders-feature": [
+        "libs/api/orders/feature/src/index.ts"
+      ],
+      "@saas/addresses-data-access": [
+        "libs/api/addresses/data-access/src/index.ts"
+      ],
+      "@saas/addresses-feature": [
+        "libs/api/addresses/feature/src/index.ts"
+      ],
+      "@saas/categories-feature": [
+        "libs/api/categories/feature/src/index.ts"
+      ],
+      "@saas/admin-auth-data-access": [
+        "libs/admin/auth/data-access/src/index.ts"
+      ],
+      "@saas/admin-auth-feature": [
+        "libs/admin/auth/feature/src/index.ts"
+      ],
       "@saas/admin-dashboard-feature": [
         "libs/admin/dashboard/feature/src/index.ts"
       ],
       "@saas/admin-products-data-access": [
         "libs/admin/products/data-access/src/index.ts"
       ],
-      "@saas/admin-products-feature": ["libs/admin/products/feature/src/index.ts"],
+      "@saas/admin-products-feature": [
+        "libs/admin/products/feature/src/index.ts"
+      ],
       "@saas/admin-categories-data-access": [
         "libs/admin/categories/data-access/src/index.ts"
       ],
       "@saas/admin-categories-feature": [
         "libs/admin/categories/feature/src/index.ts"
       ],
-      "@saas/portal-auth-data-access": ["libs/portal/auth/data-access/src/index.ts"],
-      "@saas/portal-auth-ui": ["libs/portal/auth/ui/src/index.ts"],
-      "@saas/portal-auth-feature": ["libs/portal/auth/feature/src/index.ts"],
-      "@saas/portal-products-data-access": ["libs/portal/products/data-access/src/index.ts"],
-      "@saas/portal-products-feature": ["libs/portal/products/feature/src/index.ts"],
-      "@saas/portal-categories-data-access": ["libs/portal/categories/data-access/src/index.ts"],
-      "@saas/portal-categories-feature": ["libs/portal/categories/feature/src/index.ts"]
+      "@saas/portal-auth-data-access": [
+        "libs/portal/auth/data-access/src/index.ts"
+      ],
+      "@saas/portal-auth-ui": [
+        "libs/portal/auth/ui/src/index.ts"
+      ],
+      "@saas/portal-auth-feature": [
+        "libs/portal/auth/feature/src/index.ts"
+      ],
+      "@saas/portal-products-data-access": [
+        "libs/portal/products/data-access/src/index.ts"
+      ],
+      "@saas/portal-products-feature": [
+        "libs/portal/products/feature/src/index.ts"
+      ],
+      "@saas/portal-categories-data-access": [
+        "libs/portal/categories/data-access/src/index.ts"
+      ],
+      "@saas/portal-categories-feature": [
+        "libs/portal/categories/feature/src/index.ts"
+      ],
+      "@saas/admin-orders-feature": [
+        "libs/admin/orders/feature/src/index.ts"
+      ],
+      "@saas/admin-orders-data-access": [
+        "libs/admin/orders/data-access/src/index.ts"
+      ],
+      "@saas/admin-users-feature": [
+        "libs/admin/users/feature/src/index.ts"
+      ],
+      "@saas/admin-users-data-access": [
+        "libs/admin/users/data-access/src/index.ts"
+      ],
+      "@saas/portal-cart": [
+        "libs/portal/cart/src/index.ts"
+      ],
+      "@saas/portal-orders-data-access": [
+        "libs/portal/orders/data-access/src/index.ts"
+      ]
     },
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true

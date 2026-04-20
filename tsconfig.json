@@ -89,6 +89,18 @@
     },
     {
       "path": "./apps/admin"
+    },
+    {
+      "path": "./libs/admin/orders/data-access"
+    },
+    {
+      "path": "./libs/admin/users/data-access"
+    },
+    {
+      "path": "./libs/admin/orders/feature"
+    },
+    {
+      "path": "./libs/admin/users/feature"
     }
   ]
 }
